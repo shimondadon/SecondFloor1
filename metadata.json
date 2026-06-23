@@ -1,0 +1,6 @@
+{
+  "name": "Second Floor | Boutique Apartments",
+  "description": "סדרת דירות אירוח מעוצבות, צעירות ותוססות ברוח פופ-ארט מודרנית עם חווית הזמנה קלה ומהירה.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
